@@ -193,6 +193,51 @@
       "figures": [],
       "github": "https://github.com/pablosantostejado/analisis-real-madrid-euroliga",
       "url": ""
+    },
+    {
+      "title": "Física Computacional en Fortran",
+      "subtitle": "",
+      "year": "2026",
+      "image": "imagenes/fortran_am.png",
+      "description": "Cuatro proyectos de cálculo numérico y simulación física en Fortran 77: Fourier/AM, Monte Carlo, Schrödinger radial y ecuación del calor 2D.",
+      "longDescription": "Colección de cuatro proyectos de cálculo numérico y simulación física implementados en Fortran 77 durante el curso: (1) Transformada de Fourier Discreta aplicada a modulación AM, demodulación coherente, filtrado paso bajo y señal audible de 440 Hz; (2) Simulación de Monte Carlo y criterio de Metropolis para partículas sometidas a gravedad entre paredes duras, incluyendo repulsión de esferas duras y formación de capas; (3) Resolución de la ecuación de Schrödinger radial para el potencial de Hulthén mediante diferencias finitas y diagonalización con LAPACK (DSTEVR), validando autovalores y valores esperados frente a resultados exactos y el teorema de Feynman-Hellmann; y (4) Evolución térmica 2D con el método explícito FTCS en una habitación con paredes y ventana (vidrio simple o doble acristalamiento).",
+      "demoUrl": "",
+      "videoUrl": "",
+      "media": {
+        "featuredImage": "",
+        "featuredImageCaption": "",
+        "screenshots": [
+          {
+            "image": "imagenes/fortran_mc3d.png",
+            "caption": "Trayectoria 3D de Monte Carlo bajo gravedad"
+          },
+          {
+            "image": "imagenes/fortran_espectro_am.png",
+            "caption": "Espectro DFT de la señal modulada AM"
+          },
+          {
+            "image": "imagenes/fortran_reconstruida.png",
+            "caption": "Señal moduladora original vs. reconstruida tras filtrado"
+          },
+          {
+            "image": "imagenes/fortran_audible.png",
+            "caption": "Señal AM audible (fc = 440 Hz, fm = 5 Hz)"
+          }
+        ]
+      },
+      "meta": [
+        { "label": "Área", "value": "Física Computacional / Métodos Numéricos" },
+        { "label": "Herramientas", "value": "Fortran 77, LAPACK, LaTeX" }
+      ],
+      "highlights": [
+        "DFT numérica, modulación AM, demodulación coherente y filtrado paso bajo.",
+        "Monte Carlo / Metropolis en 3D con gravedad e interacción de esferas duras.",
+        "Diagonalización de Schrödinger radial (potencial de Hulthén) con LAPACK (DSTEVR).",
+        "Ecuación del calor 2D por diferencias finitas explícitas (FTCS)."
+      ],
+      "figures": [],
+      "github": "https://github.com/pablosantostejado/fisica-computacional-fortran",
+      "url": ""
     }
   ],
   "experience": [],
