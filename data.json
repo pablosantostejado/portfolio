@@ -208,20 +208,20 @@
         "featuredImageCaption": "",
         "screenshots": [
           {
+            "image": "imagenes/fortran_ej1_suma.png",
+            "caption": "Suma de dos señales sinusoidales"
+          },
+          {
+            "image": "imagenes/fortran_ej3_demodulada.png",
+            "caption": "Espectro DFT de la señal demodulada"
+          },
+          {
             "image": "imagenes/fortran_mc3d.png",
             "caption": "Trayectoria 3D de Monte Carlo bajo gravedad"
           },
           {
-            "image": "imagenes/fortran_espectro_am.png",
-            "caption": "Espectro DFT de la señal modulada AM"
-          },
-          {
-            "image": "imagenes/fortran_reconstruida.png",
-            "caption": "Señal moduladora original vs. reconstruida tras filtrado"
-          },
-          {
-            "image": "imagenes/fortran_audible.png",
-            "caption": "Señal AM audible (fc = 440 Hz, fm = 5 Hz)"
+            "image": "imagenes/fortran_capas.svg",
+            "caption": "Formación de capas (Npart = 15, 38, 60)"
           }
         ]
       },
