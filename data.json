@@ -212,8 +212,8 @@
             "caption": "Suma de dos señales sinusoidales"
           },
           {
-            "image": "imagenes/fortran_ej3_demodulada.png",
-            "caption": "Espectro DFT de la señal demodulada"
+            "image": "imagenes/fortran_calor3d.png",
+            "caption": "Distribución de temperatura tras 8 horas (FTCS)"
           },
           {
             "image": "imagenes/fortran_mc3d.png",
