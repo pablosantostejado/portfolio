@@ -148,6 +148,9 @@
         "Redacción de informe científico."
       ],
       "figures": [],
+      "reports": [
+        { "label": "Informe (PDF)", "url": "https://github.com/pablosantostejado/Simulacion_Langevin/blob/main/Dinamica_Langevin.pdf" }
+      ],
       "github": "https://github.com/pablosantostejado/Simulacion_Langevin",
       "url": ""
     },
@@ -191,6 +194,9 @@
         "Limpieza y procesado de datos históricos de la Euroliga con Pandas."
       ],
       "figures": [],
+      "reports": [
+        { "label": "Informe (PDF)", "url": "https://github.com/pablosantostejado/analisis-real-madrid-euroliga/blob/main/PROYECTO_RM.pdf" }
+      ],
       "github": "https://github.com/pablosantostejado/analisis-real-madrid-euroliga",
       "url": ""
     },
@@ -236,6 +242,10 @@
         "Ecuación del calor 2D por diferencias finitas explícitas (FTCS)."
       ],
       "figures": [],
+      "reports": [
+        { "label": "Informe Fourier (PDF)", "url": "https://github.com/pablosantostejado/fisica-computacional-fortran/blob/main/01-fourier-modulacion-am/informe.pdf" },
+        { "label": "Informe Monte Carlo (PDF)", "url": "https://github.com/pablosantostejado/fisica-computacional-fortran/blob/main/02-monte-carlo-particulas/informe.pdf" }
+      ],
       "github": "https://github.com/pablosantostejado/fisica-computacional-fortran",
       "url": ""
     }
@@ -245,8 +255,8 @@
     {
       "title": "Doble Grado en Física y Matemáticas",
       "organization": "Universidad de Salamanca (USAL)",
-      "description": "Estudiante de 5º curso. Especialización en análisis numérico, simulaciones computacionales y modelado matemático.",
-      "years": "2021 — Presente",
+      "description": "Estudiante de último curso. Especialización en análisis numérico, simulaciones computacionales y modelado matemático. TFG en Física: efectos del perfil inicial en modelos de colapso de halo de materia oscura (en curso). TFG en Matemáticas: ecuaciones diferenciales neutrales (en curso).",
+      "years": "2021 — 2027 (Final previsto)",
       "logo": ""
     }
   ],
